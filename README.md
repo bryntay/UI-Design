@@ -596,6 +596,8 @@
 
 ### Inspiration
 
+- [A1 Gallery](https://www.a1.gallery) - Hand-curated gallery of 1,000+ websites, filterable by technology stack, font, style, colour, creator, type, and category.
+
 - [CollectUI](https://collectui.com/) - Daily inspiration collected from daily ui archive and beyond. Hand picked, updating daily.
 
 - [UI Movement](https://uimovement.com/) - UI Movement is a community of design enthusiasts who share and discuss the most interesting and unique UI designs.
